@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact BCS Advisory to schedule a business consulting strategy session.">
+  <title>Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body data-page="contact">
+  <!-- <a class="skip-link" href="#main-content">Skip to content</a> -->
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero contact-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h1>Start with a focused strategy conversation.</h1>
+        </div>
+        <p class="page-hero-copy reveal reveal-delay-1">Tell us what you are trying to solve. A senior advisor will review your note and respond with a practical next step.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <aside class="contact-panel reveal">
+          <p class="eyebrow">Reach Us</p>
+          <h2 id="contact-response-time">We respond within one business day.</h2>
+          <div class="contact-list" id="contact-list">
+            <a href="mailto:hello@bcsadvisory.com">hello@bcsadvisory.com</a>
+            <a href="tel:+18005550192">+1 (800) 555-0192</a>
+            <span>New York, London, Singapore</span>
+          </div>
+          <div class="expect-card">
+            <strong>What to expect</strong>
+            <p>A concise discovery call, a high-level assessment of your challenge, and a clear recommendation for the best next move.</p>
+          </div>
+        </aside>
+
+        <section class="form-card reveal reveal-delay-1" aria-labelledby="contact-form-title">
+          <div class="form-heading">
+            <p class="eyebrow">Book a Session</p>
+            <h2 id="contact-form-title">Tell us about your priorities.</h2>
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+                <p class="field-error" id="name-error"></p>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" inputmode="email" aria-describedby="email-error">
+                <p class="field-error" id="email-error"></p>
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" aria-describedby="phone-error">
+                <p class="field-error" id="phone-error"></p>
+              </div>
+              <div class="form-field">
+                <label for="service">Service</label>
+                <select id="service" name="service" aria-describedby="service-error">
+                  <option value="">Select a service</option>
+                </select>
+                <p class="field-error" id="service-error"></p>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error"></p>
+            </div>
+            <button class="btn btn-primary form-submit" type="submit">Send Request</button>
+          </form>
+          <div class="success-message" id="form-success" role="status" aria-live="polite" hidden>
+            <strong>Message received.</strong>
+            <p>Thank you for reaching out. A BCS advisor will contact you within one business day.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

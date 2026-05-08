@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Business Strategy",
+    "description": "Clarify your market position, growth priorities, and board-level choices with a practical strategy your team can execute.",
+    "process": [
+      "Executive diagnosis and stakeholder interviews",
+      "Market, customer, and competitor review",
+      "Strategic option design and financial sizing",
+      "90-day operating roadmap with owners and milestones"
+    ],
+    "outcomes": [
+      "Clear growth thesis",
+      "Prioritized strategic initiatives",
+      "Decision-ready executive narrative",
+      "Aligned leadership team"
+    ]
+  },
+  {
+    "title": "Operations Optimization",
+    "description": "Improve margins, speed, and accountability by redesigning workflows, metrics, and management cadence.",
+    "process": [
+      "Process mapping and bottleneck analysis",
+      "Cost, capacity, and service-level review",
+      "Operating rhythm and KPI design",
+      "Implementation sprint planning"
+    ],
+    "outcomes": [
+      "Reduced waste and rework",
+      "Cleaner accountability",
+      "Improved throughput",
+      "More predictable management cadence"
+    ]
+  },
+  {
+    "title": "Digital Transformation",
+    "description": "Modernize systems, data, and customer journeys without losing sight of business value and adoption.",
+    "process": [
+      "Digital maturity assessment",
+      "Technology and data roadmap",
+      "Change readiness and adoption planning",
+      "Governance model for delivery teams"
+    ],
+    "outcomes": [
+      "Higher digital adoption",
+      "Better decision visibility",
+      "Lower transformation risk",
+      "Roadmap tied to business value"
+    ]
+  },
+  {
+    "title": "Financial Advisory",
+    "description": "Strengthen profitability, capital allocation, and performance management with finance-led decision support.",
+    "process": [
+      "Financial baseline and profitability analysis",
+      "Scenario modeling and investment review",
+      "Performance dashboard design",
+      "Capital allocation recommendations"
+    ],
+    "outcomes": [
+      "Improved margin visibility",
+      "Sharper investment decisions",
+      "Actionable performance reporting",
+      "Better board-level financial story"
+    ]
+  },
+  {
+    "title": "Market Expansion",
+    "description": "Evaluate and launch new markets, channels, or segments with disciplined research and practical go-to-market planning.",
+    "process": [
+      "Market attractiveness screening",
+      "Customer and channel validation",
+      "Entry strategy and operating requirements",
+      "Launch roadmap and risk controls"
+    ],
+    "outcomes": [
+      "Validated expansion thesis",
+      "Clear go-to-market plan",
+      "Reduced launch risk",
+      "Defined investment requirements"
+    ]
+  },
+  {
+    "title": "Change Management",
+    "description": "Help leaders mobilize teams, communicate decisions, and sustain transformation after the initial push.",
+    "process": [
+      "Stakeholder and readiness assessment",
+      "Change story and communication plan",
+      "Capability-building roadmap",
+      "Adoption measurement and reinforcement"
+    ],
+    "outcomes": [
+      "Stronger employee adoption",
+      "Clearer leadership messaging",
+      "Reduced transformation fatigue",
+      "Sustained behavior change"
+    ]
+  }
+]

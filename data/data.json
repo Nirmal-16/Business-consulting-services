@@ -1,0 +1,11 @@
+{
+  "brand": {
+    "name": "BCS Advisory",
+    "tagline": "Business Consulting Studio",
+    "logo": {
+      "src": "./assets/images/logo/bcs-logo.svg",
+      "width": 42,
+      "height": 42
+    }
+  }
+}

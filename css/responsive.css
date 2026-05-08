@@ -1,0 +1,169 @@
+@media (min-width: 640px) {
+  h1 {
+    font-size: 3.35rem;
+  }
+
+  h2 {
+    font-size: 2.55rem;
+  }
+
+  .hero-proof {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .services-grid,
+  .testimonials-grid,
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 860px) {
+  .section {
+    padding: 94px 0;
+  }
+
+  .nav-links,
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .nav-toggle,
+  .mobile-menu {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.03fr) minmax(360px, 0.97fr);
+    align-items: center;
+  }
+
+  .section-head {
+    grid-template-columns: minmax(0, 0.95fr) minmax(320px, 0.65fr);
+    align-items: end;
+  }
+
+  .section-head-center {
+    display: block;
+  }
+
+  .results-layout,
+  .about-intro,
+  .mission-grid,
+  .why-layout,
+  .contact-layout,
+  .page-hero-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  .service-page-layout {
+    grid-template-columns: 340px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .service-aside {
+    position: sticky;
+    top: 104px;
+  }
+
+  .service-detail-card {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+
+  .service-detail-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cta-layout {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .cta-actions {
+    justify-content: flex-end;
+    margin-top: 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.3fr repeat(3, 0.7fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  h1 {
+    font-size: 4.55rem;
+  }
+
+  h2 {
+    font-size: 3.1rem;
+  }
+
+  .hero-section {
+    padding: 78px 0 72px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .nav-shell {
+    gap: 10px;
+  }
+
+  .brand-logo-frame {
+    width: 38px;
+    height: 38px;
+    flex-basis: 38px;
+  }
+
+  .brand-text strong {
+    font-size: 1rem;
+  }
+
+  .brand-text span {
+    font-size: 0.72rem;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  h2 {
+    font-size: 1.95rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .hero-insight {
+    position: static;
+    width: 100%;
+    margin-top: 14px;
+  }
+
+  .hero-media img {
+    min-height: 320px;
+  }
+}

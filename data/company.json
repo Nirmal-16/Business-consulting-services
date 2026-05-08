@@ -1,0 +1,43 @@
+{
+  "companyName": "BCS Advisory",
+  "description": "A senior-led consulting firm helping ambitious organizations make better strategic decisions and execute them with discipline.",
+  "mission": "We help leadership teams define the right strategy, mobilize their organizations, and turn transformation priorities into measurable progress.",
+  "vision": "Our vision is a market where leaders can scale without losing discipline, culture, or customer trust.",
+  "founder": {
+    "name": "Maya Hart",
+    "role": "Founder and Managing Partner",
+    "bio": "Maya built BCS after two decades inside growth-stage companies, private equity portfolio operations, and enterprise transformation programs. Her work blends analytical depth with the operating judgment leaders need when the stakes are high."
+  },
+  "values": [
+    {
+      "title": "Clarity",
+      "description": "We reduce noise so leaders can make confident decisions."
+    },
+    {
+      "title": "Candor",
+      "description": "We say the useful thing, even when the useful thing is hard."
+    },
+    {
+      "title": "Ownership",
+      "description": "We stay accountable for outcomes, not just recommendations."
+    },
+    {
+      "title": "Momentum",
+      "description": "We turn analysis into practical action quickly."
+    }
+  ],
+  "advantages": [
+    {
+      "title": "Senior-led work",
+      "description": "Every engagement is shaped by experienced operators and advisors."
+    },
+    {
+      "title": "Execution discipline",
+      "description": "Roadmaps include owners, cadence, and measurable decision points."
+    },
+    {
+      "title": "Tailored approach",
+      "description": "We adapt the work to your market, maturity, and operating constraints."
+    }
+  ]
+}
