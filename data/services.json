@@ -1,98 +1,1097 @@
 [
   {
-    "title": "Business Strategy",
-    "description": "Clarify your market position, growth priorities, and board-level choices with a practical strategy your team can execute.",
-    "process": [
-      "Executive diagnosis and stakeholder interviews",
-      "Market, customer, and competitor review",
-      "Strategic option design and financial sizing",
-      "90-day operating roadmap with owners and milestones"
+    "id": "business-strategy",
+    "frameworkLabel": "Our Strategic Advisory Framework",
+    "title": "Business Strategy & Growth Advisory",
+    "subheading": "Structured strategic frameworks designed to strengthen competitive positioning, improve profitability, and enable sustainable long-term expansion.",
+    "cta": {
+      "label": "Request Strategic Consultation",
+      "href": "./contact.html"
+    },
+    "executiveOverview": [
+      "Business growth requires disciplined strategy, market clarity, operational alignment, and measurable execution.",
+      "Our Business Strategy & Growth Advisory service supports organizations in defining strategic direction, strengthening competitive advantage, and building structured growth roadmaps backed by data-driven insights.",
+      "We work with startups, SMEs, and established enterprises seeking sustainable expansion rather than short-term acceleration."
+    ],
+    "audience": [
+      "Early-stage companies seeking market validation",
+      "Growth-stage businesses preparing for expansion",
+      "Organizations facing stagnating revenue",
+      "Enterprises undergoing strategic restructuring",
+      "Leadership teams requiring structured direction"
+    ],
+    "challenges": [
+      "Lack of clear strategic direction",
+      "Weak competitive positioning",
+      "Unpredictable revenue growth",
+      "Misaligned operational priorities",
+      "Market entry uncertainty",
+      "Inefficient resource allocation",
+      "Scaling without process maturity"
+    ],
+    "framework": [
+      {
+        "phase": 1,
+        "title": "Strategic Diagnostic Assessment",
+        "items": [
+          "Business model evaluation",
+          "Market positioning analysis",
+          "Revenue stream assessment",
+          "Competitive benchmarking",
+          "SWOT analysis",
+          "Financial performance review",
+          "Risk exposure mapping"
+        ],
+        "deliverable": "Comprehensive Diagnostic Report"
+      },
+      {
+        "phase": 2,
+        "title": "Market & Competitive Intelligence",
+        "items": [
+          "Industry trend analysis",
+          "Customer segmentation",
+          "Value proposition refinement",
+          "Pricing strategy review",
+          "Demand forecasting"
+        ],
+        "deliverable": "Market Intelligence Brief"
+      },
+      {
+        "phase": 3,
+        "title": "Growth Strategy Development",
+        "items": [
+          "Revenue growth strategy",
+          "Expansion model (geographic/product)",
+          "Channel strategy design",
+          "Strategic partnership roadmap",
+          "Portfolio prioritization",
+          "Scenario planning"
+        ],
+        "deliverable": "90–180 Day Strategic Roadmap"
+      },
+      {
+        "phase": 4,
+        "title": "Financial & Performance Alignment",
+        "items": [
+          "Revenue projection modeling",
+          "Profitability improvement strategy",
+          "Cost-to-value alignment",
+          "Capital allocation guidance",
+          "KPI framework design"
+        ],
+        "deliverable": "Performance Dashboard Framework"
+      },
+      {
+        "phase": 5,
+        "title": "Implementation Roadmap",
+        "items": [
+          "Milestone planning",
+          "Responsibility matrix",
+          "Execution timeline",
+          "Risk mitigation planning",
+          "Monitoring mechanisms"
+        ],
+        "deliverable": "Structured Execution Plan"
+      }
+    ],
+    "tools": [
+      "SWOT & PESTLE Analysis",
+      "Porter's Five Forces",
+      "Balanced Scorecard Framework",
+      "Revenue Waterfall Analysis",
+      "Business Model Canvas",
+      "Financial Forecast Modeling",
+      "Competitive Positioning Matrix"
+    ],
+    "deliverables": [
+      "Strategic Diagnostic Report",
+      "Market Intelligence Assessment",
+      "Structured Growth Roadmap",
+      "Financial Projection Model",
+      "KPI Monitoring Framework",
+      "Executive Presentation Deck"
     ],
     "outcomes": [
-      "Clear growth thesis",
-      "Prioritized strategic initiatives",
-      "Decision-ready executive narrative",
-      "Aligned leadership team"
-    ]
+      "Clear long-term direction",
+      "Improved revenue predictability",
+      "Stronger market positioning",
+      "Optimized cost-to-revenue ratio",
+      "Reduced strategic risk exposure",
+      "Measurable performance tracking"
+    ],
+    "engagement": {
+      "duration": "6–16 Weeks (depending on scope)",
+      "types": [
+        "Project-Based Strategic Advisory",
+        "Quarterly Strategy Retainer",
+        "Ongoing Executive Advisory"
+      ],
+      "governance": [
+        "Bi-weekly review meetings",
+        "Executive reporting",
+        "KPI tracking dashboards"
+      ]
+    },
+    "confidentiality": "All engagements are conducted under strict confidentiality agreements. Sensitive financial, strategic, and operational information is handled with controlled access protocols.",
+    "industries": [
+      "Technology & SaaS",
+      "Manufacturing",
+      "Retail & Distribution",
+      "Professional Services",
+      "Healthcare & Education"
+    ],
+    "faq": [
+      {
+        "question": "How is this different from generic business consulting?",
+        "answer": "This service focuses exclusively on structured growth strategy backed by analytical frameworks, financial modeling, and measurable performance indicators rather than general advisory."
+      },
+      {
+        "question": "How long before we see results?",
+        "answer": "Strategic clarity is typically achieved within the first 6–8 weeks. Revenue impact timelines depend on implementation speed and market conditions."
+      },
+      {
+        "question": "Do you assist with execution?",
+        "answer": "Yes. We provide structured implementation planning and optional ongoing advisory support."
+      },
+      {
+        "question": "What data is required from our side?",
+        "answer": "Financial statements, operational data, market insights, customer segmentation data, and organizational structure information."
+      },
+      {
+        "question": "Can startups with limited data benefit?",
+        "answer": "Yes. In early-stage cases, we focus on business model validation, lean financial projections, and structured market entry strategy."
+      },
+      {
+        "question": "Is this suitable for companies in decline?",
+        "answer": "Yes. We provide restructuring and repositioning strategies for businesses experiencing stagnation or revenue decline."
+      },
+      {
+        "question": "How do you measure success?",
+        "answer": "Success is measured using predefined KPIs including revenue growth, margin improvement, operational efficiency metrics, and strategic milestone completion."
+      },
+      {
+        "question": "Do you provide investment readiness support?",
+        "answer": "Yes. We assist with financial modeling, pitch preparation, and investor-aligned growth strategy."
+      },
+      {
+        "question": "What is the pricing model?",
+        "answer": "Pricing depends on scope, business size, and engagement duration. Detailed proposals are provided after initial consultation."
+      },
+      {
+        "question": "Is ongoing advisory available after completion?",
+        "answer": "Yes. Clients may opt for quarterly or annual strategic advisory retainers."
+      }
+    ],
+    "description": "Clarify your market position, growth priorities, and board-level choices with a practical strategy your team can execute."
   },
   {
-    "title": "Operations Optimization",
-    "description": "Improve margins, speed, and accountability by redesigning workflows, metrics, and management cadence.",
-    "process": [
-      "Process mapping and bottleneck analysis",
-      "Cost, capacity, and service-level review",
-      "Operating rhythm and KPI design",
-      "Implementation sprint planning"
+    "id": "operations-optimization",
+    "frameworkLabel": "Our Operations Excellence Framework",
+    "title": "Operations Optimization & Performance Excellence",
+    "subheading": "Disciplined operating models that improve margins, throughput, and accountability across people, process, and performance management.",
+    "cta": {
+      "label": "Request Operations Assessment",
+      "href": "./contact.html"
+    },
+    "executiveOverview": [
+      "Operational excellence is the foundation of scalable growth—without it, strategy stalls and margins erode under complexity.",
+      "Our Operations Optimization service redesigns workflows, management cadence, and performance systems so leadership teams gain predictability and frontline teams gain clarity.",
+      "We partner with operators who need measurable improvement in cost structure, service levels, and execution discipline—not theoretical process maps."
+    ],
+    "audience": [
+      "COOs and operations leaders managing scaling complexity",
+      "Businesses with margin pressure or inconsistent delivery",
+      "Organizations post-merger or post-transformation",
+      "Leadership teams standardizing multi-site operations",
+      "Companies preparing for rapid growth or cost restructuring"
+    ],
+    "challenges": [
+      "Process bottlenecks and hidden waste",
+      "Unclear ownership across functions",
+      "Inconsistent service or quality levels",
+      "Weak management cadence and KPI discipline",
+      "Capacity constraints limiting growth",
+      "Siloed teams and fragmented workflows",
+      "Difficulty sustaining improvement after initial projects"
+    ],
+    "framework": [
+      {
+        "phase": 1,
+        "title": "Operating Diagnostic",
+        "items": [
+          "End-to-end process mapping",
+          "Bottleneck and waste identification",
+          "Cost and capacity baseline",
+          "Service-level performance review",
+          "Organizational accountability assessment"
+        ],
+        "deliverable": "Operations Diagnostic Report"
+      },
+      {
+        "phase": 2,
+        "title": "Performance Architecture Design",
+        "items": [
+          "KPI hierarchy and target setting",
+          "Management rhythm design",
+          "Role clarity and RACI development",
+          "Escalation and decision protocols",
+          "Cross-functional workflow redesign"
+        ],
+        "deliverable": "Performance Management Blueprint"
+      },
+      {
+        "phase": 3,
+        "title": "Optimization & Lean Execution",
+        "items": [
+          "Quick-win elimination initiatives",
+          "Capacity and throughput modeling",
+          "Standard work documentation",
+          "Automation and tooling opportunities",
+          "Vendor and supply chain alignment"
+        ],
+        "deliverable": "Optimization Playbook"
+      },
+      {
+        "phase": 4,
+        "title": "Financial Impact Alignment",
+        "items": [
+          "Margin bridge modeling",
+          "Cost-to-serve analysis",
+          "Investment prioritization",
+          "Benefits tracking framework",
+          "Board-ready operating narrative"
+        ],
+        "deliverable": "Financial Impact Model"
+      },
+      {
+        "phase": 5,
+        "title": "Implementation & Sustainment",
+        "items": [
+          "Sprint-based rollout planning",
+          "Change leadership support",
+          "Training and capability building",
+          "Audit and reinforcement mechanisms",
+          "Continuous improvement governance"
+        ],
+        "deliverable": "90-Day Execution Roadmap"
+      }
+    ],
+    "tools": [
+      "Value Stream Mapping",
+      "Theory of Constraints Analysis",
+      "OEE & Throughput Modeling",
+      "RACI & Accountability Matrices",
+      "Cost-to-Serve Modeling",
+      "Lean Six Sigma Frameworks",
+      "Operating Cadence Scorecards"
+    ],
+    "deliverables": [
+      "Operations Diagnostic Report",
+      "Redesigned Process Maps",
+      "KPI & Management Cadence Toolkit",
+      "Optimization Initiative Portfolio",
+      "Financial Benefits Tracker",
+      "Executive Implementation Deck"
     ],
     "outcomes": [
       "Reduced waste and rework",
-      "Cleaner accountability",
-      "Improved throughput",
-      "More predictable management cadence"
-    ]
+      "Cleaner accountability across teams",
+      "Improved throughput and service levels",
+      "More predictable management cadence",
+      "Visible margin improvement opportunities",
+      "Sustainable continuous improvement culture"
+    ],
+    "engagement": {
+      "duration": "8–14 Weeks (depending on scope)",
+      "types": [
+        "Focused Diagnostic & Roadmap",
+        "Full Optimization Program",
+        "Ongoing Operations Advisory Retainer"
+      ],
+      "governance": [
+        "Weekly operating reviews during active sprints",
+        "Executive steering sessions",
+        "Benefits realization dashboards"
+      ]
+    },
+    "confidentiality": "Operational and financial data shared during engagements is protected under NDA with role-based access and secure document handling protocols.",
+    "industries": [
+      "Manufacturing & Industrial",
+      "Retail & Consumer",
+      "Healthcare Operations",
+      "Logistics & Distribution",
+      "Professional & Shared Services"
+    ],
+    "faq": [
+      {
+        "question": "How is this different from a lean or Six Sigma project?",
+        "answer": "We integrate analytical process improvement with management systems, financial impact modeling, and leadership cadence—not tool deployment alone."
+      },
+      {
+        "question": "Will this disrupt daily operations?",
+        "answer": "Engagements are phased to minimize disruption, with quick wins identified early and larger changes sequenced with operational leaders."
+      },
+      {
+        "question": "Do you implement changes or only advise?",
+        "answer": "We co-design and support implementation sprints; optional retainers extend hands-on advisory through rollout."
+      },
+      {
+        "question": "What systems access do you need?",
+        "answer": "ERP or operational data, process documentation, KPI reports, and access to functional leaders for workshops and validation."
+      },
+      {
+        "question": "Can you work across multiple sites?",
+        "answer": "Yes. We standardize core processes while allowing justified local variation where market or regulatory context requires it."
+      },
+      {
+        "question": "How quickly can savings be identified?",
+        "answer": "Diagnostic phases typically surface prioritized opportunities within 3–5 weeks, with quick wins executable shortly after."
+      },
+      {
+        "question": "How do you measure success?",
+        "answer": "Through predefined metrics: cost reduction, cycle time, quality, capacity utilization, and management cadence adherence."
+      },
+      {
+        "question": "Is this suitable for service businesses?",
+        "answer": "Yes. Our frameworks adapt to knowledge work, client delivery, and shared services environments—not only manufacturing."
+      },
+      {
+        "question": "What is the pricing model?",
+        "answer": "Scoped by complexity, number of sites, and depth of implementation support; proposals follow discovery."
+      },
+      {
+        "question": "Do you offer post-engagement support?",
+        "answer": "Yes. Quarterly operations advisory retainers are available to sustain gains and coach leadership teams."
+      }
+    ],
+    "description": "Improve margins, speed, and accountability by redesigning workflows, metrics, and management cadence."
   },
   {
-    "title": "Digital Transformation",
-    "description": "Modernize systems, data, and customer journeys without losing sight of business value and adoption.",
-    "process": [
-      "Digital maturity assessment",
-      "Technology and data roadmap",
-      "Change readiness and adoption planning",
-      "Governance model for delivery teams"
+    "id": "digital-transformation",
+    "frameworkLabel": "Our Digital Transformation Framework",
+    "title": "Digital Transformation & Technology Strategy",
+    "subheading": "Business-led modernization of systems, data, and customer journeys—with adoption, governance, and value realization at the center.",
+    "cta": {
+      "label": "Request Digital Strategy Session",
+      "href": "./contact.html"
+    },
+    "executiveOverview": [
+      "Digital transformation fails when technology outpaces operating readiness, data quality, and change adoption.",
+      "Our advisory connects business priorities to technology roadmaps, ensuring investments improve decision speed, customer experience, and operational resilience.",
+      "We guide leadership teams through assessment, prioritization, and governed delivery—so transformation produces measurable business value, not shelf-ware."
+    ],
+    "audience": [
+      "CIOs and CTOs aligning tech spend to business outcomes",
+      "CEOs leading enterprise modernization programs",
+      "Organizations replacing legacy systems or ERP platforms",
+      "Teams building data and analytics capabilities",
+      "Companies struggling with low digital adoption"
+    ],
+    "challenges": [
+      "Fragmented systems and data silos",
+      "Unclear technology investment priorities",
+      "Low user adoption after deployments",
+      "Legacy constraints limiting agility",
+      "Weak governance across IT and business",
+      "Transformation fatigue among teams",
+      "Difficulty linking tech spend to ROI"
+    ],
+    "framework": [
+      {
+        "phase": 1,
+        "title": "Digital Maturity Assessment",
+        "items": [
+          "Capability and maturity benchmarking",
+          "Technology landscape inventory",
+          "Data quality and architecture review",
+          "Customer journey digital touchpoint audit",
+          "Risk and technical debt mapping"
+        ],
+        "deliverable": "Digital Maturity Assessment Report"
+      },
+      {
+        "phase": 2,
+        "title": "Strategic Roadmap Design",
+        "items": [
+          "Business case prioritization",
+          "Target architecture principles",
+          "Multi-year technology roadmap",
+          "Vendor and platform evaluation criteria",
+          "Investment phasing and dependencies"
+        ],
+        "deliverable": "Transformation Roadmap"
+      },
+      {
+        "phase": 3,
+        "title": "Operating Model & Governance",
+        "items": [
+          "Delivery governance design",
+          "Product vs. project operating model",
+          "Data ownership and stewardship",
+          "Security and compliance alignment",
+          "Vendor management framework"
+        ],
+        "deliverable": "Governance & Operating Model Blueprint"
+      },
+      {
+        "phase": 4,
+        "title": "Change & Adoption Planning",
+        "items": [
+          "Stakeholder impact analysis",
+          "Training and enablement strategy",
+          "Communications and sponsorship plan",
+          "Adoption metrics definition",
+          "Resistance and risk mitigation"
+        ],
+        "deliverable": "Change & Adoption Plan"
+      },
+      {
+        "phase": 5,
+        "title": "Value Realization & Execution Support",
+        "items": [
+          "Benefits tracking framework",
+          "Program milestone planning",
+          "Executive steering cadence",
+          "Delivery health reviews",
+          "Continuous optimization loops"
+        ],
+        "deliverable": "Value Realization Dashboard Framework"
+      }
+    ],
+    "tools": [
+      "Digital Maturity Models",
+      "TOGAF-Aligned Architecture Views",
+      "Business Value Mapping",
+      "Customer Journey Analytics",
+      "TCO & ROI Modeling",
+      "Agile Portfolio Governance",
+      "ADKAR Change Framework"
+    ],
+    "deliverables": [
+      "Digital Maturity Assessment",
+      "Prioritized Transformation Roadmap",
+      "Target Architecture Overview",
+      "Governance Charter & RACI",
+      "Change & Adoption Playbook",
+      "Executive Steering Pack"
     ],
     "outcomes": [
-      "Higher digital adoption",
-      "Better decision visibility",
-      "Lower transformation risk",
-      "Roadmap tied to business value"
-    ]
+      "Higher digital adoption across teams",
+      "Better decision visibility from data",
+      "Lower transformation and delivery risk",
+      "Roadmap tied to measurable business value",
+      "Aligned IT and business leadership",
+      "Sustainable program governance"
+    ],
+    "engagement": {
+      "duration": "10–20 Weeks (depending on scope)",
+      "types": [
+        "Strategy & Roadmap Advisory",
+        "Program Governance Support",
+        "Ongoing Transformation Office Advisory"
+      ],
+      "governance": [
+        "Bi-weekly program reviews",
+        "Executive steering committee support",
+        "Benefits and adoption dashboards"
+      ]
+    },
+    "confidentiality": "System architectures, security postures, and proprietary data models are handled under strict confidentiality with controlled stakeholder access.",
+    "industries": [
+      "Technology & SaaS",
+      "Financial Services",
+      "Healthcare",
+      "Retail & E-Commerce",
+      "Manufacturing & Supply Chain"
+    ],
+    "faq": [
+      {
+        "question": "Do you implement technology or only advise?",
+        "answer": "We focus on strategy, governance, and value realization; we partner with your IT teams and implementation vendors for delivery."
+      },
+      {
+        "question": "Can you help select vendors or platforms?",
+        "answer": "Yes. We facilitate structured evaluations aligned to business requirements, TCO, and integration complexity—not vendor-led sales cycles."
+      },
+      {
+        "question": "How do you prevent low adoption?",
+        "answer": "Adoption is designed into the program from phase one through change planning, sponsorship, training, and measurable adoption KPIs."
+      },
+      {
+        "question": "What if we already started a transformation?",
+        "answer": "We conduct mid-program assessments to rebaseline roadmaps, governance, and benefits tracking without restarting from zero."
+      },
+      {
+        "question": "Do you work with cloud migrations?",
+        "answer": "Yes, including cloud strategy, workload prioritization, and operating model shifts required for cloud-native ways of working."
+      },
+      {
+        "question": "How is success measured?",
+        "answer": "Through adoption rates, milestone delivery, cost and efficiency targets, and business KPIs tied to each initiative."
+      },
+      {
+        "question": "Is this suitable for mid-market companies?",
+        "answer": "Yes. We right-size governance and roadmaps to organizational scale and internal capability."
+      },
+      {
+        "question": "What data do you need upfront?",
+        "answer": "Application inventory, architecture diagrams, program status, spend data, and access to business and IT stakeholders."
+      },
+      {
+        "question": "What is the pricing model?",
+        "answer": "Based on program complexity, stakeholder scope, and duration of governance support required."
+      },
+      {
+        "question": "Can you stay on through implementation?",
+        "answer": "Yes. Retainer-based transformation office advisory is available for ongoing steering and benefits tracking."
+      }
+    ],
+    "description": "Modernize systems, data, and customer journeys without losing sight of business value and adoption."
   },
   {
-    "title": "Financial Advisory",
-    "description": "Strengthen profitability, capital allocation, and performance management with finance-led decision support.",
-    "process": [
-      "Financial baseline and profitability analysis",
-      "Scenario modeling and investment review",
-      "Performance dashboard design",
-      "Capital allocation recommendations"
+    "id": "financial-advisory",
+    "frameworkLabel": "Our Financial Advisory Framework",
+    "title": "Financial Advisory & Performance Management",
+    "subheading": "Finance-led decision support that strengthens profitability, capital discipline, and board-ready performance visibility.",
+    "cta": {
+      "label": "Request Financial Advisory Consultation",
+      "href": "./contact.html"
+    },
+    "executiveOverview": [
+      "Strong financial management turns complexity into clarity—enabling leaders to allocate capital, protect margins, and communicate confidently to boards and investors.",
+      "Our Financial Advisory service combines rigorous analysis with practical performance systems your finance and operating teams can run.",
+      "We support CFOs, founders, and leadership teams who need sharper visibility, scenario discipline, and investment-grade financial narratives."
+    ],
+    "audience": [
+      "CFOs building or upgrading finance functions",
+      "Founders preparing for fundraising or exit",
+      "PE-backed portfolio companies",
+      "Leadership teams facing margin compression",
+      "Boards requiring improved reporting discipline"
+    ],
+    "challenges": [
+      "Limited margin and profitability visibility",
+      "Weak scenario and investment analysis",
+      "Inconsistent management reporting",
+      "Unclear capital allocation priorities",
+      "Cash flow unpredictability",
+      "Board packs lacking decision-ready insight",
+      "Finance teams overloaded with reporting vs. insight"
+    ],
+    "framework": [
+      {
+        "phase": 1,
+        "title": "Financial Baseline & Diagnostic",
+        "items": [
+          "P&L and margin decomposition",
+          "Working capital and cash flow review",
+          "Cost structure and driver analysis",
+          "Reporting quality assessment",
+          "Benchmarking against peers"
+        ],
+        "deliverable": "Financial Diagnostic Report"
+      },
+      {
+        "phase": 2,
+        "title": "Scenario & Investment Analysis",
+        "items": [
+          "Multi-scenario financial modeling",
+          "Investment and initiative ROI review",
+          "Sensitivity and break-even analysis",
+          "Capital structure considerations",
+          "Risk-adjusted decision frameworks"
+        ],
+        "deliverable": "Scenario Planning Model"
+      },
+      {
+        "phase": 3,
+        "title": "Performance Dashboard Design",
+        "items": [
+          "KPI hierarchy for leadership and board",
+          "Driver-based planning templates",
+          "Variance analysis protocols",
+          "Departmental accountability metrics",
+          "Reporting cadence design"
+        ],
+        "deliverable": "Performance Dashboard Framework"
+      },
+      {
+        "phase": 4,
+        "title": "Capital Allocation & Profitability",
+        "items": [
+          "Portfolio and initiative prioritization",
+          "Pricing and margin improvement levers",
+          "Cost transformation opportunities",
+          "Cash deployment guidelines",
+          "Incentive alignment recommendations"
+        ],
+        "deliverable": "Capital Allocation Playbook"
+      },
+      {
+        "phase": 5,
+        "title": "Board & Investor Narrative",
+        "items": [
+          "Executive and board pack structure",
+          "Investor storyline development",
+          "Forecast credibility assessment",
+          "Due diligence readiness support",
+          "Ongoing reporting coaching"
+        ],
+        "deliverable": "Board-Ready Financial Pack"
+      }
+    ],
+    "tools": [
+      "Driver-Based Financial Modeling",
+      "DCF & Valuation Frameworks",
+      "Margin Bridge Analysis",
+      "Rolling Forecast Models",
+      "Unit Economics Templates",
+      "Balanced Scorecard for Finance",
+      "Investment Committee Memos"
+    ],
+    "deliverables": [
+      "Financial Diagnostic Report",
+      "Integrated Financial Model",
+      "Performance Dashboard Templates",
+      "Capital Allocation Recommendations",
+      "Board Reporting Pack",
+      "Executive Presentation Deck"
     ],
     "outcomes": [
-      "Improved margin visibility",
-      "Sharper investment decisions",
+      "Improved margin and cash visibility",
+      "Sharper investment and capital decisions",
       "Actionable performance reporting",
-      "Better board-level financial story"
-    ]
+      "Better board-level financial storytelling",
+      "More disciplined forecasting",
+      "Aligned incentives and accountability"
+    ],
+    "engagement": {
+      "duration": "6–12 Weeks (depending on scope)",
+      "types": [
+        "Diagnostic & Modeling Project",
+        "CFO Advisory Retainer",
+        "Fundraising & Investor Readiness Support"
+      ],
+      "governance": [
+        "Bi-weekly finance leadership sessions",
+        "Board prep working sessions",
+        "Live model review workshops"
+      ]
+    },
+    "confidentiality": "Financial statements, forecasts, and investor materials are protected under NDA with secure handling and limited distribution lists.",
+    "industries": [
+      "Technology & SaaS",
+      "Healthcare",
+      "Manufacturing",
+      "Consumer & Retail",
+      "Professional Services"
+    ],
+    "faq": [
+      {
+        "question": "Is this outsourced CFO services?",
+        "answer": "We provide advisory, modeling, and performance design; interim CFO placements can be discussed separately if needed."
+      },
+      {
+        "question": "Can you support fundraising?",
+        "answer": "Yes. We build investor-grade models, narratives, and diligence-ready materials aligned to your growth story."
+      },
+      {
+        "question": "What systems do you work with?",
+        "answer": "We are system-agnostic—Excel, Google Sheets, and major ERP/BI platforms—with focus on insight quality, not tool preference."
+      },
+      {
+        "question": "How detailed are the models?",
+        "answer": "Detail matches the decision—board-level summaries with drill-down drivers for management and scenario planning."
+      },
+      {
+        "question": "Do you audit financials?",
+        "answer": "No. We advise on analysis and performance management; audit work remains with your auditors."
+      },
+      {
+        "question": "What data is required?",
+        "answer": "Historical financials, management accounts, budgets, operational drivers, and cap table or debt schedules as applicable."
+      },
+      {
+        "question": "How fast can we improve reporting?",
+        "answer": "Dashboard frameworks are typically defined within 4–6 weeks, with rollout dependent on data availability."
+      },
+      {
+        "question": "Is this suitable for pre-revenue startups?",
+        "answer": "Yes, with emphasis on unit economics, runway modeling, and investor narrative rather than historical margin analysis."
+      },
+      {
+        "question": "What is the pricing model?",
+        "answer": "Scoped by modeling complexity, stakeholder involvement, and retainer vs. project structure."
+      },
+      {
+        "question": "Can you train our finance team?",
+        "answer": "Yes. We include knowledge transfer and coaching so internal teams can sustain models and cadence."
+      }
+    ],
+    "description": "Strengthen profitability, capital allocation, and performance management with finance-led decision support."
   },
   {
-    "title": "Market Expansion",
-    "description": "Evaluate and launch new markets, channels, or segments with disciplined research and practical go-to-market planning.",
-    "process": [
-      "Market attractiveness screening",
-      "Customer and channel validation",
-      "Entry strategy and operating requirements",
-      "Launch roadmap and risk controls"
+    "id": "market-expansion",
+    "frameworkLabel": "Our Market Expansion Framework",
+    "title": "Market Expansion & Go-to-Market Strategy",
+    "subheading": "Disciplined market entry and growth planning that validates opportunity, designs practical go-to-market motion, and controls launch risk.",
+    "cta": {
+      "label": "Request Expansion Strategy Session",
+      "href": "./contact.html"
+    },
+    "executiveOverview": [
+      "Expansion without validation wastes capital—successful growth requires structured market assessment, customer insight, and executable launch plans.",
+      "Our Market Expansion advisory helps leadership teams evaluate new geographies, segments, and channels with research rigor and operating realism.",
+      "We support companies that need a defensible expansion thesis, clear investment requirements, and a roadmap leadership can stand behind."
+    ],
+    "audience": [
+      "Companies entering new geographic markets",
+      "Brands launching new product lines or segments",
+      "Organizations evaluating channel partnerships",
+      "Leadership teams comparing build vs. partner vs. acquire",
+      "Investors requiring market validation before capital deployment"
+    ],
+    "challenges": [
+      "Unclear market attractiveness and sizing",
+      "Weak customer and competitive insight",
+      "Underestimated operating requirements",
+      "Misaligned pricing and positioning",
+      "Channel conflict and partner risk",
+      "Launch timelines without risk controls",
+      "Capital deployed before validation"
+    ],
+    "framework": [
+      {
+        "phase": 1,
+        "title": "Market Screening & Prioritization",
+        "items": [
+          "Market sizing and growth assessment",
+          "Regulatory and entry barrier review",
+          "Competitive landscape mapping",
+          "Attractiveness scoring model",
+          "Short-list prioritization"
+        ],
+        "deliverable": "Market Prioritization Report"
+      },
+      {
+        "phase": 2,
+        "title": "Customer & Channel Validation",
+        "items": [
+          "Customer segment definition",
+          "Value proposition testing",
+          "Channel economics analysis",
+          "Partner landscape assessment",
+          "Pricing and packaging review"
+        ],
+        "deliverable": "Validation Insights Brief"
+      },
+      {
+        "phase": 3,
+        "title": "Go-to-Market Strategy Design",
+        "items": [
+          "Entry strategy selection",
+          "Sales and marketing motion design",
+          "Localization requirements",
+          "Partner strategy and criteria",
+          "Launch sequencing plan"
+        ],
+        "deliverable": "Go-to-Market Strategy Document"
+      },
+      {
+        "phase": 4,
+        "title": "Operating & Investment Planning",
+        "items": [
+          "Capability and talent requirements",
+          "Supply chain and fulfillment needs",
+          "Investment and P&L modeling",
+          "Risk register and mitigations",
+          "Success metrics definition"
+        ],
+        "deliverable": "Expansion Investment Model"
+      },
+      {
+        "phase": 5,
+        "title": "Launch Roadmap & Governance",
+        "items": [
+          "90-day launch plan",
+          "Pilot design and learnings loops",
+          "Executive governance cadence",
+          "Performance tracking setup",
+          "Scale-or-exit decision criteria"
+        ],
+        "deliverable": "Launch Execution Roadmap"
+      }
+    ],
+    "tools": [
+      "TAM/SAM/SOM Analysis",
+      "Competitive Positioning Maps",
+      "Customer Insight Frameworks",
+      "Channel Economics Models",
+      "Pricing Architecture Analysis",
+      "Risk-Adjusted Investment Models",
+      "Launch Readiness Scorecards"
+    ],
+    "deliverables": [
+      "Market Prioritization Assessment",
+      "Customer & Channel Validation Report",
+      "Go-to-Market Strategy",
+      "Expansion Financial Model",
+      "Launch Roadmap & Risk Register",
+      "Executive Decision Deck"
     ],
     "outcomes": [
       "Validated expansion thesis",
       "Clear go-to-market plan",
-      "Reduced launch risk",
-      "Defined investment requirements"
-    ]
+      "Reduced launch and capital risk",
+      "Defined investment requirements",
+      "Aligned sales, marketing, and operations",
+      "Measurable launch success criteria"
+    ],
+    "engagement": {
+      "duration": "8–16 Weeks (depending on scope)",
+      "types": [
+        "Market Assessment Project",
+        "Full Go-to-Market Design",
+        "Launch Advisory Retainer"
+      ],
+      "governance": [
+        "Bi-weekly expansion steering reviews",
+        "Pilot milestone checkpoints",
+        "Investment committee-ready updates"
+      ]
+    },
+    "confidentiality": "Market research, competitive intelligence, and expansion plans are treated as highly confidential with controlled circulation.",
+    "industries": [
+      "Consumer & Retail",
+      "Technology & SaaS",
+      "Healthcare & Life Sciences",
+      "Industrial & Manufacturing",
+      "Financial & Professional Services"
+    ],
+    "faq": [
+      {
+        "question": "Do you conduct primary research?",
+        "answer": "We design research programs and partner with specialist firms when primary interviews or surveys are required."
+      },
+      {
+        "question": "Can you help choose between markets?",
+        "answer": "Yes. Our prioritization framework scores markets on attractiveness, fit, risk, and resource requirements."
+      },
+      {
+        "question": "Do you support international expansion?",
+        "answer": "Yes, including regulatory considerations, localization, and operating model design for new geographies."
+      },
+      {
+        "question": "How do you validate before major spend?",
+        "answer": "Through structured pilots, customer validation, and staged investment gates tied to predefined success metrics."
+      },
+      {
+        "question": "Can you work with our sales team?",
+        "answer": "Absolutely. Go-to-market design includes sales motion, compensation alignment, and enablement planning."
+      },
+      {
+        "question": "What if expansion fails?",
+        "answer": "We build scale-or-exit criteria upfront so leadership can make disciplined decisions without sunk-cost bias."
+      },
+      {
+        "question": "How is success measured?",
+        "answer": "Through launch KPIs: pipeline, revenue ramp, CAC, market share proxies, and milestone completion."
+      },
+      {
+        "question": "Is this only for large enterprises?",
+        "answer": "No. We right-size validation and launch plans for growth-stage and mid-market companies as well."
+      },
+      {
+        "question": "What is the pricing model?",
+        "answer": "Depends on number of markets, research depth, and implementation support required."
+      },
+      {
+        "question": "Do you stay on through launch?",
+        "answer": "Yes. Launch advisory retainers provide ongoing steering through the first 90–180 days."
+      }
+    ],
+    "description": "Evaluate and launch new markets, channels, or segments with disciplined research and practical go-to-market planning."
   },
   {
-    "title": "Change Management",
-    "description": "Help leaders mobilize teams, communicate decisions, and sustain transformation after the initial push.",
-    "process": [
-      "Stakeholder and readiness assessment",
-      "Change story and communication plan",
-      "Capability-building roadmap",
-      "Adoption measurement and reinforcement"
+    "id": "change-management",
+    "frameworkLabel": "Our Change Management Framework",
+    "title": "Change Management & Organizational Transformation",
+    "subheading": "Structured change leadership that mobilizes people, sustains adoption, and protects transformation investments after the initial push.",
+    "cta": {
+      "label": "Request Change Advisory Consultation",
+      "href": "./contact.html"
+    },
+    "executiveOverview": [
+      "Transformation outcomes depend as much on people and culture as on process and technology—without adoption, even the best plans underdeliver.",
+      "Our Change Management service helps leaders communicate decisions clearly, build capability, and measure behavior change through structured methodologies.",
+      "We partner with organizations navigating restructuring, digital programs, M&A integration, and cultural shifts that require sustained leadership alignment."
+    ],
+    "audience": [
+      "CHROs and people leaders driving transformation",
+      "Program sponsors of ERP or digital initiatives",
+      "Leadership teams post-merger or restructuring",
+      "Organizations with repeated failed change efforts",
+      "Executives needing enterprise-wide alignment"
+    ],
+    "challenges": [
+      "Low employee adoption and engagement",
+      "Unclear or inconsistent leadership messaging",
+      "Transformation fatigue and change saturation",
+      "Siloed communication across functions",
+      "Capability gaps blocking new ways of working",
+      "Resistance from middle management",
+      "No measurement of behavior change"
+    ],
+    "framework": [
+      {
+        "phase": 1,
+        "title": "Stakeholder & Readiness Assessment",
+        "items": [
+          "Stakeholder mapping and influence analysis",
+          "Organizational readiness survey",
+          "Change impact assessment",
+          "Culture and sentiment review",
+          "Sponsor and coalition evaluation"
+        ],
+        "deliverable": "Change Readiness Report"
+      },
+      {
+        "phase": 2,
+        "title": "Change Strategy & Narrative",
+        "items": [
+          "Case for change articulation",
+          "Leadership messaging architecture",
+          "Audience-specific communication plans",
+          "Sponsor roadmap and coaching",
+          "Resistance management approach"
+        ],
+        "deliverable": "Change Strategy & Communications Plan"
+      },
+      {
+        "phase": 3,
+        "title": "Capability & Enablement",
+        "items": [
+          "Role-based training needs analysis",
+          "Learning journey design",
+          "Coach-the-coach programs",
+          "Manager enablement toolkits",
+          "Performance support resources"
+        ],
+        "deliverable": "Enablement & Training Blueprint"
+      },
+      {
+        "phase": 4,
+        "title": "Adoption Measurement & Reinforcement",
+        "items": [
+          "Adoption KPI definition",
+          "Pulse survey design",
+          "Recognition and reinforcement tactics",
+          "Feedback loops with leadership",
+          "Course correction protocols"
+        ],
+        "deliverable": "Adoption Measurement Framework"
+      },
+      {
+        "phase": 5,
+        "title": "Sustainment & Culture Alignment",
+        "items": [
+          "Embedding new behaviors in rituals",
+          "Policy and incentive alignment",
+          "Transition to business-as-usual",
+          "Lessons learned and playbooks",
+          "Ongoing change office design"
+        ],
+        "deliverable": "Sustainment Playbook"
+      }
+    ],
+    "tools": [
+      "ADKAR Change Model",
+      "Stakeholder Influence Matrices",
+      "Change Impact Assessments",
+      "Organizational Network Analysis",
+      "Pulse Survey Instruments",
+      "Leader Coaching Frameworks",
+      "Adoption Scorecards"
+    ],
+    "deliverables": [
+      "Change Readiness Assessment",
+      "Communications & Engagement Plan",
+      "Training & Enablement Materials Outline",
+      "Manager Toolkit",
+      "Adoption Dashboard Framework",
+      "Executive Steering Pack"
     ],
     "outcomes": [
       "Stronger employee adoption",
       "Clearer leadership messaging",
       "Reduced transformation fatigue",
-      "Sustained behavior change"
-    ]
+      "Sustained behavior change",
+      "Measurable adoption metrics",
+      "Aligned incentives and rituals"
+    ],
+    "engagement": {
+      "duration": "8–18 Weeks (aligned to program timeline)",
+      "types": [
+        "Change Strategy & Planning",
+        "Program-Embedded Change Support",
+        "Ongoing Change Office Advisory"
+      ],
+      "governance": [
+        "Weekly change team standups",
+        "Bi-weekly sponsor coaching",
+        "Adoption dashboards for steering"
+      ]
+    },
+    "confidentiality": "Employee sentiment data, restructuring plans, and internal communications are handled with strict confidentiality and care.",
+    "industries": [
+      "Technology & SaaS",
+      "Healthcare",
+      "Financial Services",
+      "Manufacturing",
+      "Retail & Consumer"
+    ],
+    "faq": [
+      {
+        "question": "How is this different from HR consulting?",
+        "answer": "We focus on transformation adoption tied to specific business programs—not general HR policy or talent strategy."
+      },
+      {
+        "question": "Can you embed in our transformation program?",
+        "answer": "Yes. We work alongside PMOs, IT, and business leads as integrated change partners."
+      },
+      {
+        "question": "Do you facilitate workshops?",
+        "answer": "Yes—including leadership alignment, manager enablement, and frontline engagement sessions."
+      },
+      {
+        "question": "How do you handle resistance?",
+        "answer": "Through structured stakeholder plans, manager coaching, targeted interventions, and sponsor accountability."
+      },
+      {
+        "question": "Can you measure culture change?",
+        "answer": "We use adoption KPIs, pulse surveys, and behavioral indicators—not vague culture statements alone."
+      },
+      {
+        "question": "Is this only for large transformations?",
+        "answer": "No. We scale approaches for divisional changes, system rollouts, and mid-market reorganizations."
+      },
+      {
+        "question": "What if leaders are misaligned?",
+        "answer": "Sponsor coaching and alignment workshops are core to our early-phase work before broad communications launch."
+      },
+      {
+        "question": "How long does adoption take?",
+        "answer": "Varies by change magnitude; initial adoption signals often appear within 6–10 weeks with sustainment over subsequent quarters."
+      },
+      {
+        "question": "What is the pricing model?",
+        "answer": "Based on program scale, stakeholder population, and embedded support duration."
+      },
+      {
+        "question": "Do you stay after go-live?",
+        "answer": "Yes. Sustainment advisory ensures behaviors stick and benefits are protected post-launch."
+      }
+    ],
+    "description": "Help leaders mobilize teams, communicate decisions, and sustain transformation after the initial push."
   }
 ]

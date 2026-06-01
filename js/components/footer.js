@@ -26,7 +26,7 @@ export async function renderFooter() {
   };
   const links = NAV_LINKS.map((link) => `<a href="${escapeHtml(link.href)}">${escapeHtml(link.label)}</a>`).join("");
   const serviceLinks = services.map((service) => {
-    const href = service.href || "./services.html";
+    const href = service.href || (service.id ? `./services.html#${service.id}` : "./services.html");
     return `<a href="${escapeHtml(href)}">${escapeHtml(service.title)}</a>`;
   }).join("");
   const legalLinks = SITE_CONFIG.legalLinks.map((link) => {
@@ -52,13 +52,7 @@ export async function renderFooter() {
             <h2 class="footer-title">Company</h2>
             <div class="footer-links">${links}</div>
           </div>
-          <div>
-            <h2 class="footer-title">Services</h2>
-            <div class="footer-links">${serviceLinks}</div>
-          </div>
-          <div>
-            <h2 class="footer-title">Contact</h2>
-            <div class="footer-links">${renderContactLinks(contact)}</div>
+          <div>Your SAP row should ideally become:nks(contact)}</div>
           </div>
         </div>
         <div class="footer-bottom">

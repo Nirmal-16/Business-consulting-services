@@ -27,8 +27,16 @@ document.addEventListener("DOMContentLoaded", async () => {
     pagePromise = initAboutPage();
   }
 
-  await Promise.all([shellPromise, pagePromise]);
+  await shellPromise;
+  await pagePromise;
   initScrollReveal();
+
+  if (page === "services") {
+    const header = document.querySelector(".site-header");
+    if (header) {
+      document.documentElement.style.setProperty("--header-offset", `${header.offsetHeight}px`);
+    }
+  }
 });
 
 async function initAboutPage() {

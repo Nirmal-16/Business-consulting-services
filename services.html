@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore BCS Advisory consulting services including strategy, operations, financial advisory, digital transformation, and market expansion.">
+  <meta name="description" content="Explore BCS Advisory service domains including strategy, operations, financial advisory, digital transformation, and market expansion.">
   <title>Services | BCS Advisory</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,32 +11,41 @@
   <link rel="stylesheet" href="./css/style.css">
   <link rel="stylesheet" href="./css/layout.css">
   <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/services-domain.css">
   <link rel="stylesheet" href="./css/responsive.css">
 </head>
 <body data-page="services">
   <a class="skip-link" href="#main-content">Skip to content</a>
   <div id="site-header"></div>
 
-  <main id="main-content">
-    <section class="page-hero services-hero">
-      <div class="container page-hero-grid">
-        <div class="reveal">
-          <p class="eyebrow">Services</p>
-          <h1>Consulting services built for measurable business impact.</h1>
+  <main id="main-content" class="services-main">
+    <div class="services-page-head">
+      <section class="page-hero services-overview-hero" aria-labelledby="services-overview-heading">
+        <div class="container services-hero-inner reveal">
+          <p class="eyebrow">Service Domains</p>
+          <h1 id="services-overview-heading">Advisory built for measurable business impact.</h1>
+          <p class="services-hero-lead">Explore structured methodologies, deliverables, and engagement models across our advisory domains.</p>
         </div>
-        <p class="page-hero-copy reveal reveal-delay-1">From strategy through execution, our services help leadership teams clarify priorities, remove friction, and build repeatable systems for growth.</p>
-      </div>
-    </section>
+      </section>
 
-    <section class="section">
-      <div class="container service-page-layout">
-        <aside class="service-aside reveal" aria-label="Engagement approach">
-          <p class="eyebrow">How We Engage</p>
-          <h2>Clear diagnosis. Focused roadmap. Accountable delivery.</h2>
-          <p>Every service is adapted to the maturity, market, and operating model of your organization.</p>
-          <a class="btn btn-secondary" href="./contact.html">Discuss Your Challenge</a>
-        </aside>
-        <div class="service-detail-list" id="services-list" aria-live="polite"></div>
+      <section class="domain-selector-section" aria-label="Choose a service domain">
+        <div class="container">
+          <nav class="domain-nav reveal" id="domain-nav" role="tablist" aria-label="Service domains"></nav>
+        </div>
+      </section>
+    </div>
+
+    <section class="section domain-content-section" aria-label="Service domain detail">
+      <div class="container domain-content-wrap">
+        <div class="domain-content-layout">
+          <div class="domain-detail" id="domain-detail" aria-live="polite">
+            <div class="loading-state">Loading service domains...</div>
+          </div>
+          <aside class="domain-section-aside" id="domain-section-aside" hidden>
+            <p class="domain-section-aside-label">On this page</p>
+            <nav class="domain-section-nav" id="domain-section-nav" aria-label="Sections in this domain"></nav>
+          </aside>
+        </div>
       </div>
     </section>
 

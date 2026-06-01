@@ -25,7 +25,7 @@ async function renderServicePreview() {
         <h3>${service.title}</h3>
         <p>${service.description}</p>
       </div>
-      <a class="text-link" href="./services.html">View service</a>
+      <a class="text-link" href="./services.html#${service.id || ""}">View service</a>
     `;
     container.appendChild(card);
   });
