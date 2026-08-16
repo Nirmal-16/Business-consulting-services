@@ -19,45 +19,132 @@
   <div id="site-header"></div>
 
   <main id="main-content" class="services-main">
+    <!-- 1. HERO / SERVICES POSITIONING -->
     <div class="services-page-head">
-      <section class="page-hero services-overview-hero" aria-labelledby="services-overview-heading">
+      <section class="page-hero services-internal-hero" aria-labelledby="services-overview-heading">
         <div class="container services-hero-inner reveal">
-          <p class="eyebrow">Service Domains</p>
-          <h1 id="services-overview-heading">Advisory built for measurable business impact.</h1>
-          <p class="services-hero-lead">Explore structured methodologies, deliverables, and engagement models across our advisory domains.</p>
-        </div>
-      </section>
+          <div class="services-hero-content">
+            <div class="hero-breadcrumb">
+              <a href="./index.html">Home</a> <span>/</span> <strong>Our Services</strong>
+            </div>
+            <h1 id="services-overview-heading">Comprehensive Business Consulting & Advisory</h1>
+            <p class="services-hero-lead">We help organizations understand complex business challenges, improve performance, transform operations, and create practical paths toward sustainable growth.</p>
+            <div class="services-hero-stats">
+              <div class="stat-item"><strong>17</strong> <span>Industries Served</span></div>
+              <div class="stat-item"><strong>10</strong> <span>Consulting Domains</span></div>
+              <div class="stat-item"><strong>5</strong> <span>Stage Methodology</span></div>
+            </div>
+          </div>
+          <div class="services-hero-graphic" aria-hidden="true">
+            <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Decorative background grid -->
+              <path d="M0 50 H400 M0 100 H400 M0 150 H400 M0 200 H400 M0 250 H400" stroke="var(--color-line)" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
+              <path d="M100 0 V300 M200 0 V300 M300 0 V300" stroke="var(--color-line)" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
+              
+              <!-- Abstract structural nodes (representing consulting alignment) -->
+              <rect x="40" y="80" width="100" height="60" rx="4" fill="#ffffff" stroke="var(--color-primary-dark)" stroke-width="2" opacity="0.9"/>
+              <line x1="60" y1="100" x2="120" y2="100" stroke="var(--color-muted)" stroke-width="4" stroke-linecap="round"/>
+              <line x1="60" y1="115" x2="100" y2="115" stroke="var(--color-muted)" stroke-width="4" stroke-linecap="round"/>
 
-      <section class="domain-selector-section" aria-label="Choose a service domain">
-        <div class="container">
-          <nav class="domain-nav reveal" id="domain-nav" role="tablist" aria-label="Service domains"></nav>
+              <rect x="220" y="40" width="140" height="80" rx="4" fill="#ffffff" stroke="var(--color-accent-dark)" stroke-width="2" opacity="0.9"/>
+              <line x1="240" y1="65" x2="340" y2="65" stroke="var(--color-accent)" stroke-width="4" stroke-linecap="round"/>
+              <line x1="240" y1="85" x2="300" y2="85" stroke="var(--color-muted)" stroke-width="4" stroke-linecap="round"/>
+              <line x1="240" y1="100" x2="320" y2="100" stroke="var(--color-muted)" stroke-width="4" stroke-linecap="round"/>
+
+              <rect x="140" y="180" width="120" height="70" rx="4" fill="#ffffff" stroke="var(--color-primary)" stroke-width="2" opacity="0.9"/>
+              <line x1="160" y1="205" x2="240" y2="205" stroke="var(--color-primary)" stroke-width="4" stroke-linecap="round"/>
+              <line x1="160" y1="225" x2="210" y2="225" stroke="var(--color-muted)" stroke-width="4" stroke-linecap="round"/>
+
+              <!-- Connection lines (representing transformation & paths) -->
+              <path d="M140 110 C180 110, 180 180, 220 180" stroke="var(--color-primary)" stroke-width="3" stroke-dasharray="6 6"/>
+              <path d="M290 120 C290 150, 240 150, 200 180" stroke="var(--color-accent)" stroke-width="3" stroke-dasharray="6 6"/>
+
+              <!-- Growth path overlay -->
+              <path d="M40 240 L160 160 L240 170 L360 80" stroke="var(--color-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="40" cy="240" r="6" fill="var(--color-primary-dark)"/>
+              <circle cx="160" cy="160" r="6" fill="var(--color-primary-dark)"/>
+              <circle cx="240" cy="170" r="6" fill="var(--color-primary-dark)"/>
+              <circle cx="360" cy="80" r="8" fill="var(--color-accent-dark)"/>
+            </svg>
+          </div>
         </div>
       </section>
     </div>
 
-    <section class="section domain-content-section" aria-label="Service domain detail">
-      <div class="container domain-content-wrap">
-        <div class="domain-content-layout">
-          <div class="domain-detail" id="domain-detail" aria-live="polite">
-            <div class="loading-state">Loading service domains...</div>
-          </div>
-          <aside class="domain-section-aside" id="domain-section-aside" hidden>
-            <p class="domain-section-aside-label">On this page</p>
-            <nav class="domain-section-nav" id="domain-section-nav" aria-label="Sections in this domain"></nav>
-          </aside>
+    <!-- 2. INDUSTRIES WE SERVE -->
+    <section id="industries" class="section domain-block domain-block-industries" aria-label="Industries We Serve">
+      <div class="container">
+        <div class="domain-block-head reveal">
+          <h2 class="domain-block-title">Industries We Serve</h2>
+          <p class="domain-block-intro">Every industry operates within its own market conditions, processes, challenges, regulations, and growth dynamics. Our consulting approach considers the specific context of each organization to develop solutions that are relevant to its business.</p>
+        </div>
+        <div id="industries-container" class="industry-cards-grid">
+          <div class="loading-state">Loading industries...</div>
         </div>
       </div>
     </section>
 
+    <!-- 3. CONSULTING SERVICES -->
+    <section id="consulting-services" class="section domain-block domain-block-services" aria-label="Our Consulting Services">
+      <div class="container">
+        <div class="domain-block-head reveal">
+          <h2 class="domain-block-title">Our Consulting Services</h2>
+          <p class="domain-block-intro">Our services are designed around business needs rather than predefined solutions. We work across strategy, operations, finance, transformation, and technology to address the challenges that matter most to each organization.</p>
+        </div>
+        <div id="services-container" class="services-cards-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR APPROACH -->
+    <section id="approach" class="section domain-block domain-block-approach" aria-label="Our Approach">
+      <div class="container">
+        <div class="domain-block-head reveal">
+          <h2 class="domain-block-title">Our Approach</h2>
+          <p class="domain-block-intro">Every organization is different. We begin by understanding the business, not by assuming the solution.</p>
+        </div>
+        <div id="approach-container" class="approach-steps">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CLIENT OUTCOMES -->
+    <section id="outcomes" class="section domain-block domain-block-outcomes" aria-label="Focused on Business Outcomes">
+      <div class="container">
+        <div class="domain-block-head reveal">
+          <h2 class="domain-block-title">Focused on Business Outcomes</h2>
+          <p class="domain-block-intro">Our success is ultimately measured by the improvement created for the organization.</p>
+        </div>
+        <div id="outcomes-container">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section id="faq" class="section domain-block domain-block-faq" aria-label="Frequently Asked Questions">
+      <div class="container">
+        <div class="domain-block-head reveal">
+          <h2 class="domain-block-title">Frequently Asked Questions</h2>
+        </div>
+        <div id="faq-container" class="faq-accordion">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FINAL CALL TO ACTION -->
     <section class="section cta-band">
       <div class="container cta-layout reveal">
         <div>
-          <p class="eyebrow">Need Direction?</p>
-          <h2>We can help you choose the right first move.</h2>
+          <p class="eyebrow">Have a Business Challenge?</p>
+          <h2>Whether you are looking to improve performance, manage growth, transform operations, or address a specific business challenge, our team can help you determine the right path forward.</h2>
         </div>
         <div class="cta-actions">
-          <a class="btn btn-primary" href="./contact.html">Book Strategy Session</a>
-          <a class="btn btn-light" href="./about.html">Meet the Firm</a>
+          <a class="btn btn-primary" href="./contact.html">Discuss Your Business Challenge</a>
+          <a class="btn btn-light" href="./contact.html">Contact Our Team</a>
         </div>
       </div>
     </section>
