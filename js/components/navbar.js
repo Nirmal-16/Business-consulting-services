@@ -15,7 +15,7 @@ export async function renderNavbar() {
     const activeClass = link.page === currentPage ? " is-active" : "";
     const ariaCurrent = link.page === currentPage ? ' aria-current="page"' : "";
 
-    return `<a class="nav-link${activeClass}" href="${escapeHtml(link.href)}"${ariaCurrent}>${escapeHtml(link.label)}</a>`;
+    return `<a class="nav-link${activeClass}" href="${escapeHtml(link.href)}"${ariaCurrent} data-label="${escapeHtml(link.label)}">${escapeHtml(link.label)}</a>`;
   }).join("");
 
   mount.innerHTML = `
@@ -75,6 +75,17 @@ function initNavbar() {
     if (event.target.matches("a")) {
       closeMenu();
     }
+  });
+
+  const navLinks = [...document.querySelectorAll(".nav-link")];
+
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.forEach((item) => item.classList.remove("is-flashing"));
+      link.classList.remove("is-flashing");
+      void link.offsetWidth;
+      link.classList.add("is-flashing");
+    });
   });
 
   window.addEventListener("scroll", () => {
